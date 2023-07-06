@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h1>{{ home.title }}</h1>
+    <Header />
   </div>
 </template>
 

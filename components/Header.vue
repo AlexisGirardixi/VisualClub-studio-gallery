@@ -1,0 +1,49 @@
+<template>
+  <div class="choiceLanguage">
+    <div>
+      <NuxLink to="#" class="choiceLanguage__item">Work</NuxLink>
+      <NuxLink to="#" class="choiceLanguage__item">Info</NuxLink>
+    </div>
+    <div>
+      <NuxtLink
+        v-for="item in locales"
+        :key="item.code"
+        :to="switchLocalePath(item.code)"
+        class="choiceLanguage__button choiceLanguage__item"
+        :class="{
+          'choiceLanguage__button--active': item.code === locale,
+        }"
+      >
+        <span>{{ item.name }} </span>
+      </NuxtLink>
+    </div>
+  </div>
+</template>
+
+<script setup>
+const { locales, locale } = useI18n()
+const switchLocalePath = useSwitchLocalePath()
+</script>
+
+<style scoped lang="scss">
+.choiceLanguage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 39px;
+  padding: 0 $gutter;
+  border-bottom: solid 1px #b9b9b9;
+  text-transform: uppercase;
+}
+
+.choiceLanguage__item {
+  margin: 0 $gutter;
+}
+.choiceLanguage__button {
+  color: #b9b9b9;
+  &--active {
+    text-decoration: underline;
+    color: #232323;
+  }
+}
+</style>

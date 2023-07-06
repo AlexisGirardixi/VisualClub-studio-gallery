@@ -7,10 +7,33 @@ export default defineNuxtConfig({
     css: {
       preprocessorOptions: {
         scss: {
-          additionalData: '@import "@/assets/styles/_vars.scss" as *; ',
+          additionalData: '@use "@/assets/styles/_vars.scss" as *; ',
         },
       },
     },
   },
-  modules: [['@nuxtjs/robots', { UserAgent: '*' }], '@nuxtjs/device'],
+  modules: [
+    ['@nuxtjs/robots', { UserAgent: '*' }],
+    '@nuxtjs/device',
+    [
+      '@nuxtjs/i18n',
+      {
+        defaultLocale: 'en',
+        locales: [
+          {
+            code: 'en',
+            name: 'En',
+            nameMobile: 'Not in French ',
+            iso: 'en-US',
+          },
+          {
+            code: 'fr',
+            name: 'Fr',
+            nameMobile: 'Français',
+            iso: 'fr-FR',
+          },
+        ],
+      },
+    ],
+  ],
 })
