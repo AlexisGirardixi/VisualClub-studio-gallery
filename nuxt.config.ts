@@ -1,7 +1,11 @@
 // https://v3.nuxtjs.org/api/configuration/nuxt.config
 
 export default defineNuxtConfig({
+  image: {
+    format: ['webp'],
+  },
   css: ['@/assets/styles/main.scss'],
+
   runtimeConfig: {},
   vite: {
     css: {
@@ -17,6 +21,7 @@ export default defineNuxtConfig({
     '@nuxtjs/device',
     [
       '@nuxtjs/i18n',
+
       {
         defaultLocale: 'en',
         locales: [
@@ -35,5 +40,6 @@ export default defineNuxtConfig({
         ],
       },
     ],
+    '@nuxt/image',
   ],
 })
