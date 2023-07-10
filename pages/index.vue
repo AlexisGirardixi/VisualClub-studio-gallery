@@ -1,13 +1,10 @@
 <template>
   <div>
     <Header />
+    <Project />
   </div>
 </template>
 
-<script lang="ts" setup>
-const home = reactive({
-  title: 'hello',
-})
-</script>
+<script lang="ts" setup></script>
 
 <style scoped></style>
