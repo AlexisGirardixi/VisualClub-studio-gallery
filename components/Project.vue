@@ -1,34 +1,36 @@
 <template>
   <div class="project">
-    <button class="project__buttonDropdown" @click="toogleDropdown">
-      <div class="project__blockName">
-        <nuxt-img
-          src="/picture/svg/IconDropdown.svg"
-          alt=""
-          width="20"
-          height="20"
-          class="project__icon"
-        /><span>{{ projectData.selectProject.name }}</span>
-      </div>
-      <span class="project__tag project__tag--gutter">
-        {{ projectData.selectProject.tag }}</span
-      >
-    </button>
-    <ul v-show="projectData.isOpen" class="project__dropdownMenu">
-      <li
-        v-for="option in projectData.options"
-        :key="option.name"
-        @click="selectProject(option)"
-      >
-        <div
-          v-if="option.name !== projectData.selectProject.name"
-          class="project__dropdownItem"
-        >
-          <NuxtLink to="#">{{ option.name }}</NuxtLink>
-          <span class="project__tag"> {{ option.tag }}</span>
+    <div class="project__blockFixed">
+      <button class="project__buttonDropdown" @click="toogleDropdown">
+        <div class="project__blockName">
+          <nuxt-img
+            src="/picture/svg/IconDropdown.svg"
+            alt=""
+            width="20"
+            height="20"
+            class="project__icon"
+          /><span>{{ projectData.selectProject.name }}</span>
         </div>
-      </li>
-    </ul>
+        <span class="project__tag project__tag--gutter">
+          {{ projectData.selectProject.tag }}</span
+        >
+      </button>
+      <ul v-show="projectData.isOpen" class="project__dropdownMenu">
+        <li
+          v-for="option in projectData.options"
+          :key="option.name"
+          @click="selectProject(option)"
+        >
+          <div
+            v-if="option.name !== projectData.selectProject.name"
+            class="project__dropdownItem"
+          >
+            <NuxtLink to="#">{{ option.name }}</NuxtLink>
+            <span class="project__tag"> {{ option.tag }}</span>
+          </div>
+        </li>
+      </ul>
+    </div>
     <ul>
       <li
         v-for="item in projectData.selectProject.picture"
@@ -456,6 +458,15 @@ const selectProject = (project: any) => {
 <style scoped lang="scss">
 .project {
   border-bottom: 1px solid #b9b9b9;
+}
+
+.project__blockFixed {
+  position: fixed;
+  top: 39px;
+  right: 0;
+  left: 0;
+  background-color: $colorLight;
+  z-index: 1;
 }
 
 .project__blockName {

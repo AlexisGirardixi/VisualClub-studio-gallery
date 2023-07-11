@@ -1,10 +1,21 @@
 <template>
-  <div>
+  <div class="home">
     <Header />
-    <Project />
+    <Project class="home__main" />
+    <Copyright />
   </div>
 </template>
 
 <script lang="ts" setup></script>
 
-<style scoped></style>
+<style scoped lang="scss">
+.home {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.home__main {
+  flex-grow: 1;
+}
+</style>

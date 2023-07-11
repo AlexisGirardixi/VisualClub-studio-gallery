@@ -27,6 +27,11 @@ const switchLocalePath = useSwitchLocalePath()
 
 <style scoped lang="scss">
 .choiceLanguage {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: $colorLight;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -34,6 +39,7 @@ const switchLocalePath = useSwitchLocalePath()
   padding: 0 $gutter;
   border-bottom: solid 1px #b9b9b9;
   text-transform: uppercase;
+  z-index: 1;
 }
 
 .choiceLanguage__item {
