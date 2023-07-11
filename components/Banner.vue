@@ -36,6 +36,7 @@ const props = defineProps<{
 .banner__text {
   animation: animate 40s linear infinite 5s;
   animation-delay: 5s;
+  margin-left: $gutter * 1.5;
 }
 
 @keyframes animate {

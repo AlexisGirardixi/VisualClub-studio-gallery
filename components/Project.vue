@@ -9,32 +9,35 @@
             width="20"
             height="20"
             class="project__icon"
+            :class="{ 'project__icon--open': projectData.isOpen }"
           /><span>{{ projectData.selectProject.name }}</span>
         </div>
         <span class="project__tag project__tag--gutter">
           {{ projectData.selectProject.tag }}</span
         >
       </button>
-      <ul v-show="projectData.isOpen" class="project__dropdownMenu">
-        <li
-          v-for="option in projectData.options"
-          :key="option.name"
-          @click="selectProject(option)"
-        >
-          <div
-            v-if="option.name !== projectData.selectProject.name"
-            class="project__dropdownItem"
+      <Transition name="slide-fade">
+        <ul v-show="projectData.isOpen" class="project__dropdownMenu">
+          <li
+            v-for="option in projectData.options"
+            :key="option.name"
+            @click="selectProject(option)"
           >
-            <NuxtLink to="#">{{ option.name }}</NuxtLink>
-            <span class="project__tag"> {{ option.tag }}</span>
-          </div>
-        </li>
-      </ul>
+            <div
+              v-if="option.name !== projectData.selectProject.name"
+              class="project__dropdownItem"
+            >
+              <span>{{ option.name }}</span>
+              <span class="project__tag"> {{ option.tag }}</span>
+            </div>
+          </li>
+        </ul>
+      </Transition>
       <Banner
         text="Hills is a travel agency specializing in mountain getaways. Whether you are an avid hiker, an extreme sports enthusiast or simply looking for a peaceful stay in the heart of nature, Hills offers you unique and memorable experiences in the most beautiful mountain regions of the world."
       />
     </div>
-    <ul>
+    <ul class="project__pictureFlexWeb">
       <li
         v-for="item in projectData.selectProject.picture"
         :key="item.url"
@@ -44,7 +47,7 @@
           :src="item.url"
           :alt="item.name"
           class="project__picture"
-          sizes="sm:100vw"
+          sizes="sm:100vw lg:50vw"
           format="webp"
         />
       </li>
@@ -480,6 +483,11 @@ const selectProject = (project: any) => {
 
 .project__icon {
   margin-right: 10px;
+  transition: transform 0.4s ease-in-out;
+
+  &--open {
+    transform: rotate(180deg);
+  }
 }
 
 .project__buttonDropdown {
@@ -505,11 +513,36 @@ const selectProject = (project: any) => {
   color: #b9b9b9;
 
   &--gutter {
-    margin-right: $gutter * 2;
+    margin-right: $gutter * 3;
   }
 }
 
 .project__listPictureProject {
   line-height: 0;
+}
+
+@media screen and (min-width: 1024px) {
+  .project__pictureFlexWeb {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .project__listPictureProject {
+    width: 50%;
+  }
+}
+
+.slide-fade-enter-active {
+  transition: all 0.4s ease-in-out;
+}
+
+.slide-fade-leave-active {
+  transition: all 0.4s ease-in;
+}
+
+.slide-fade-enter-from,
+.slide-fade-leave-to {
+  transform: translateY(20px);
+  opacity: 0;
 }
 </style>

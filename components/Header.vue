@@ -1,8 +1,18 @@
 <template>
   <div class="choiceLanguage">
     <div>
-      <NuxLink to="#" class="choiceLanguage__item">Work</NuxLink>
-      <NuxLink to="#" class="choiceLanguage__item">Info</NuxLink>
+      <NuxtLink
+        to="/"
+        class="choiceLanguage__item"
+        :class="{ 'choiceLanguage__item--active': route.path === '/' }"
+        >Work</NuxtLink
+      >
+      <NuxtLink
+        to="/info"
+        class="choiceLanguage__item"
+        :class="{ 'choiceLanguage__item--active': route.path === '/info' }"
+        >Info</NuxtLink
+      >
     </div>
     <div>
       <NuxtLink
@@ -23,6 +33,7 @@
 <script setup>
 const { locales, locale } = useI18n()
 const switchLocalePath = useSwitchLocalePath()
+const route = useRoute()
 </script>
 
 <style scoped lang="scss">
@@ -37,13 +48,17 @@ const switchLocalePath = useSwitchLocalePath()
   align-items: center;
   height: 39px;
   padding: 0 $gutter;
-  border-bottom: solid 1px #b9b9b9;
+  border-bottom: solid 1px $colorAlt;
   text-transform: uppercase;
   z-index: 1;
 }
 
 .choiceLanguage__item {
   margin: 0 $gutter;
+
+  &--active {
+    text-decoration: underline;
+  }
 }
 .choiceLanguage__button {
   color: #b9b9b9;
