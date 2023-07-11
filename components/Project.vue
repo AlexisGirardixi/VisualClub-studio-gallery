@@ -30,6 +30,9 @@
           </div>
         </li>
       </ul>
+      <Banner
+        text="Hills is a travel agency specializing in mountain getaways. Whether you are an avid hiker, an extreme sports enthusiast or simply looking for a peaceful stay in the heart of nature, Hills offers you unique and memorable experiences in the most beautiful mountain regions of the world."
+      />
     </div>
     <ul>
       <li
