@@ -35,7 +35,7 @@ copyrightData.localTime = event.getFullYear()
 }
 
 .copyright__copyright {
-  font-size: $fontSize * 1;
+  font-size: $fontSize * 1.2;
   text-align: center;
 }
 </style>

@@ -4,9 +4,17 @@ export default defineNuxtConfig({
   image: {
     format: ['webp'],
   },
+  runtimeConfig: {
+    public: {
+      instagram: 'https://www.instagram.com/visualclub_studio',
+      email: 'hi@visualclub-studio.com',
+      emailReversed: 'moc.oiduts-bulclausiv@ih',
+      linkedin: 'https://www.linkedin.com/in/alexis-girard-a08894143/',
+      gallery: 'http://www.bananamisu.fr/',
+    },
+  },
   css: ['@/assets/styles/main.scss'],
 
-  runtimeConfig: {},
   vite: {
     css: {
       preprocessorOptions: {
