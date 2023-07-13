@@ -45,5 +45,9 @@ export default defineNuxtConfig({
         ],
       },
     ],
+    '@nuxtjs/device',
   ],
+  device: {
+    refreshOnResize: true,
+  },
 })
