@@ -1,9 +1,6 @@
 // https://v3.nuxtjs.org/api/configuration/nuxt.config
 
 export default defineNuxtConfig({
-  image: {
-    format: ['webp'],
-  },
   runtimeConfig: {
     public: {
       instagram: 'https://www.instagram.com/visualclub_studio',
@@ -48,6 +45,5 @@ export default defineNuxtConfig({
         ],
       },
     ],
-    '@nuxt/image',
   ],
 })

@@ -3,7 +3,7 @@
     <div class="project__blockFixed">
       <button class="project__buttonDropdown" @click="toogleDropdown">
         <div class="project__blockName">
-          <nuxt-img
+          <img
             src="/picture/svg/IconDropdown.svg"
             alt=""
             width="20"
@@ -43,13 +43,7 @@
         :key="item.url"
         class="project__listPictureProject"
       >
-        <nuxt-img
-          :src="item.url"
-          :alt="item.name"
-          class="project__picture"
-          sizes="sm:100vw lg:50vw"
-          format="webp"
-        />
+        <img :src="item.url" :alt="item.name" class="project__picture" />
       </li>
     </ul>
   </div>
@@ -63,35 +57,35 @@ const projectData = reactive({
     tag: '#webdesign #traniningwork',
     picture: [
       {
-        url: '/picture/project/hills/hills-1.jpg',
+        url: '/picture/project/hills/hills-1.webp',
         name: '#webdesign #traniningwork #Hills',
       },
       {
-        url: '/picture/project/hills/hills-2.jpg',
+        url: '/picture/project/hills/hills-2.webp',
         name: '#webdesign #traniningwork #Hills',
       },
       {
-        url: '/picture/project/hills/hills-3.jpg',
+        url: '/picture/project/hills/hills-3.webp',
         name: '#webdesign #traniningwork #Hills',
       },
       {
-        url: '/picture/project/hills/hills-4.jpg',
+        url: '/picture/project/hills/hills-4.webp',
         name: '#webdesign #traniningwork #Hills',
       },
       {
-        url: '/picture/project/hills/hills-5.jpg',
+        url: '/picture/project/hills/hills-5.webp',
         name: '#webdesign #traniningwork #Hills',
       },
       {
-        url: '/picture/project/hills/hills-6.jpg',
+        url: '/picture/project/hills/hills-6.webp',
         name: '#webdesign #traniningwork #Hills',
       },
       {
-        url: '/picture/project/hills/hills-7.jpg',
+        url: '/picture/project/hills/hills-7.webp',
         name: '#webdesign #traniningwork #Hills',
       },
       {
-        url: '/picture/project/hills/hills-8.jpg',
+        url: '/picture/project/hills/hills-8.webp',
         name: '#webdesign #traniningwork #Hills',
       },
     ],
@@ -102,35 +96,35 @@ const projectData = reactive({
       tag: '#webdesign #traniningwork',
       picture: [
         {
-          url: '/picture/project/hills/hills-1.jpg',
+          url: '/picture/project/hills/hills-1.webp',
           name: '#webdesign #traniningwork #Hills',
         },
         {
-          url: '/picture/project/hills/hills-2.jpg',
+          url: '/picture/project/hills/hills-2.webp',
           name: '#webdesign #traniningwork #Hills',
         },
         {
-          url: '/picture/project/hills/hills-3.jpg',
+          url: '/picture/project/hills/hills-3.webp',
           name: '#webdesign #traniningwork #Hills',
         },
         {
-          url: '/picture/project/hills/hills-4.jpg',
+          url: '/picture/project/hills/hills-4.webp',
           name: '#webdesign #traniningwork #Hills',
         },
         {
-          url: '/picture/project/hills/hills-5.jpg',
+          url: '/picture/project/hills/hills-5.webp',
           name: '#webdesign #traniningwork #Hills',
         },
         {
-          url: '/picture/project/hills/hills-6.jpg',
+          url: '/picture/project/hills/hills-6.webp',
           name: '#webdesign #traniningwork #Hills',
         },
         {
-          url: '/picture/project/hills/hills-7.jpg',
+          url: '/picture/project/hills/hills-7.webp',
           name: '#webdesign #traniningwork #Hills',
         },
         {
-          url: '/picture/project/hills/hills-8.jpg',
+          url: '/picture/project/hills/hills-8.webp',
           name: '#webdesign #traniningwork #Hills',
         },
       ],
@@ -140,27 +134,27 @@ const projectData = reactive({
       tag: '#branding #webdesign',
       picture: [
         {
-          url: '/picture/project/visualClub/visualClub-1.jpg',
+          url: '/picture/project/visualClub/visualClub-1.webp',
           name: '#branding #webdesign #VisualClub',
         },
         {
-          url: '/picture/project/visualClub/visualClub-2.jpg',
+          url: '/picture/project/visualClub/visualClub-2.webp',
           name: '#branding #webdesign #VisualClub',
         },
         {
-          url: '/picture/project/visualClub/visualClub-3.jpg',
+          url: '/picture/project/visualClub/visualClub-3.webp',
           name: '#branding #webdesign #VisualClub',
         },
         {
-          url: '/picture/project/visualClub/visualClub-4.jpg',
+          url: '/picture/project/visualClub/visualClub-4.webp',
           name: '#branding #webdesign #VisualClub',
         },
         {
-          url: '/picture/project/visualClub/visualClub-5.jpg',
+          url: '/picture/project/visualClub/visualClub-5.webp',
           name: '#branding #webdesign #VisualClub',
         },
         {
-          url: '/picture/project/visualClub/visualClub-6.jpg',
+          url: '/picture/project/visualClub/visualClub-6.webp',
           name: '#branding #webdesign #VisualClub',
         },
       ],
@@ -169,7 +163,7 @@ const projectData = reactive({
       name: 'MTV',
       tag: '#motiondesign',
       picture: [
-        { url: '/picture/project/mtv/mtv-1.jpg', name: '#motiondesign #MTV' },
+        { url: '/picture/project/mtv/mtv-1.webp', name: '#motiondesign #MTV' },
       ],
     },
     {
@@ -177,27 +171,27 @@ const projectData = reactive({
       tag: '#branding #webdesign',
       picture: [
         {
-          url: '/picture/project/mastenn/mastenn-1.jpg',
+          url: '/picture/project/mastenn/mastenn-1.webp',
           name: '#branding #webdesign #Mastenn',
         },
         {
-          url: '/picture/project/mastenn/mastenn-2.jpg',
+          url: '/picture/project/mastenn/mastenn-2.webp',
           name: '#branding #webdesign #Mastenn',
         },
         {
-          url: '/picture/project/mastenn/mastenn-3.jpg',
+          url: '/picture/project/mastenn/mastenn-3.webp',
           name: '#branding #webdesign #Mastenn',
         },
         {
-          url: '/picture/project/mastenn/mastenn-4.jpg',
+          url: '/picture/project/mastenn/mastenn-4.webp',
           name: '#branding #webdesign #Mastenn',
         },
         {
-          url: '/picture/project/mastenn/mastenn-5.jpg',
+          url: '/picture/project/mastenn/mastenn-5.webp',
           name: '#branding #webdesign #Mastenn',
         },
         {
-          url: '/picture/project/mastenn/mastenn-6.jpg',
+          url: '/picture/project/mastenn/mastenn-6.webp',
           name: '#branding #webdesign #Mastenn',
         },
       ],
@@ -207,75 +201,75 @@ const projectData = reactive({
       tag: '#editorialdesign',
       picture: [
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-1.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-1.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-2.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-2.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-3.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-3.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-4.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-4.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-5.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-5.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-6.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-6.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-7.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-7.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-8.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-8.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-9.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-9.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-10.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-10.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-11.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-11.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-12.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-12.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-13.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-13.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-14.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-14.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-15.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-15.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-16.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-16.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-17.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-17.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
         {
-          url: '/picture/project/unDernierVerre/unDernierVerre-18.jpg',
+          url: '/picture/project/unDernierVerre/unDernierVerre-18.webp',
           name: '#editorialdesign #Un dernier Verrre',
         },
       ],
@@ -285,15 +279,15 @@ const projectData = reactive({
       tag: '#branding #webdesign',
       picture: [
         {
-          url: '/picture/project/lafineco/lafineco-1.jpg',
+          url: '/picture/project/lafineco/lafineco-1.webp',
           name: '#branding #webdesign',
         },
         {
-          url: '/picture/project/lafineco/lafineco-2.jpg',
+          url: '/picture/project/lafineco/lafineco-2.webp',
           name: '#branding #webdesign',
         },
         {
-          url: '/picture/project/lafineco/lafineco-3.jpg',
+          url: '/picture/project/lafineco/lafineco-3.webp',
           name: '#branding #webdesign',
         },
       ],
@@ -303,35 +297,35 @@ const projectData = reactive({
       tag: '#photography',
       picture: [
         {
-          url: '/picture/project/dalziel/dalziel-1.jpg',
+          url: '/picture/project/dalziel/dalziel-1.webp',
           name: '#photography #Dalziel',
         },
         {
-          url: '/picture/project/dalziel/dalziel-2.jpg',
+          url: '/picture/project/dalziel/dalziel-2.webp',
           name: '#photography #Dalziel',
         },
         {
-          url: '/picture/project/dalziel/dalziel-3.jpg',
+          url: '/picture/project/dalziel/dalziel-3.webp',
           name: '#photography #Dalziel',
         },
         {
-          url: '/picture/project/dalziel/dalziel-4.jpg',
+          url: '/picture/project/dalziel/dalziel-4.webp',
           name: '#photography #Dalziel',
         },
         {
-          url: '/picture/project/dalziel/dalziel-5.jpg',
+          url: '/picture/project/dalziel/dalziel-5.webp',
           name: '#photography #Dalziel',
         },
         {
-          url: '/picture/project/dalziel/dalziel-6.jpg',
+          url: '/picture/project/dalziel/dalziel-6.webp',
           name: '#photography #Dalziel',
         },
         {
-          url: '/picture/project/dalziel/dalziel-7.jpg',
+          url: '/picture/project/dalziel/dalziel-7.webp',
           name: '#photography #Dalziel',
         },
         {
-          url: '/picture/project/dalziel/dalziel-8.jpg',
+          url: '/picture/project/dalziel/dalziel-8.webp',
           name: '#photography #Dalziel',
         },
       ],
@@ -341,23 +335,23 @@ const projectData = reactive({
       tag: '#webdesign #traniningwork',
       picture: [
         {
-          url: '/picture/project/imm/imm-1.jpg',
+          url: '/picture/project/imm/imm-1.webp',
           name: '#webdesign #traniningwork #IMM',
         },
         {
-          url: '/picture/project/imm/imm-2.jpg',
+          url: '/picture/project/imm/imm-2.webp',
           name: '#webdesign #traniningwork #IMM',
         },
         {
-          url: '/picture/project/imm/imm-3.jpg',
+          url: '/picture/project/imm/imm-3.webp',
           name: '#webdesign #traniningwork #IMM',
         },
         {
-          url: '/picture/project/imm/imm-4.jpg',
+          url: '/picture/project/imm/imm-4.webp',
           name: '#webdesign #traniningwork #IMM',
         },
         {
-          url: '/picture/project/imm/imm-5.jpg',
+          url: '/picture/project/imm/imm-5.webp',
           name: '#webdesign #traniningwork #IMM',
         },
       ],
@@ -367,27 +361,27 @@ const projectData = reactive({
       tag: '#editorialdesign',
       picture: [
         {
-          url: '/picture/project/diversion/diversion-1.jpg',
+          url: '/picture/project/diversion/diversion-1.webp',
           name: '#editorialdesign #Diversion',
         },
         {
-          url: '/picture/project/diversion/diversion-2.jpg',
+          url: '/picture/project/diversion/diversion-2.webp',
           name: '#editorialdesign #Diversion',
         },
         {
-          url: '/picture/project/diversion/diversion-3.jpg',
+          url: '/picture/project/diversion/diversion-3.webp',
           name: '#editorialdesign #Diversion',
         },
         {
-          url: '/picture/project/diversion/diversion-4.jpg',
+          url: '/picture/project/diversion/diversion-4.webp',
           name: '#editorialdesign #Diversion',
         },
         {
-          url: '/picture/project/diversion/diversion-5.jpg',
+          url: '/picture/project/diversion/diversion-5.webp',
           name: '#editorialdesign #Diversion',
         },
         {
-          url: '/picture/project/diversion/diversion-6.jpg',
+          url: '/picture/project/diversion/diversion-6.webp',
           name: '#editorialdesign #Diversion',
         },
       ],
@@ -397,23 +391,23 @@ const projectData = reactive({
       tag: '#photography',
       picture: [
         {
-          url: '/picture/project/colombaix/colombaix-1.jpg',
+          url: '/picture/project/colombaix/colombaix-1.webp',
           name: '#photography #Colombaix',
         },
         {
-          url: '/picture/project/colombaix/colombaix-2.jpg',
+          url: '/picture/project/colombaix/colombaix-2.webp',
           name: '#photography #Colombaix',
         },
         {
-          url: '/picture/project/colombaix/colombaix-3.jpg',
+          url: '/picture/project/colombaix/colombaix-3.webp',
           name: '#photography #Colombaix',
         },
         {
-          url: '/picture/project/colombaix/colombaix-4.jpg',
+          url: '/picture/project/colombaix/colombaix-4.webp',
           name: '#photography #Colombaix',
         },
         {
-          url: '/picture/project/colombaix/colombaix-5.jpg',
+          url: '/picture/project/colombaix/colombaix-5.webp',
           name: '#photography #Colombaix',
         },
       ],
@@ -423,23 +417,23 @@ const projectData = reactive({
       tag: '#editorialdesign',
       picture: [
         {
-          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-1.jpg',
+          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-1.webp',
           name: '#editorialdesign #Nom à Jamais Provisoire ',
         },
         {
-          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-2.jpg',
+          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-2.webp',
           name: '#editorialdesign #Nom à Jamais Provisoire ',
         },
         {
-          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-3.jpg',
+          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-3.webp',
           name: '#editorialdesign #Nom à Jamais Provisoire ',
         },
         {
-          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-4.jpg',
+          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-4.webp',
           name: '#editorialdesign #Nom à Jamais Provisoire ',
         },
         {
-          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-5.jpg',
+          url: '/picture/project/nomAJamaisProvisoire/nomAJmaisProvisoire-5.webp',
           name: '#editorialdesign #Nom à Jamais Provisoire ',
         },
       ],
@@ -521,6 +515,11 @@ const selectProject = (project: any) => {
   line-height: 0;
 }
 
+.project__picture {
+  width: 100vw;
+  height: auto;
+}
+
 @media screen and (min-width: 1024px) {
   .project__pictureFlexWeb {
     display: flex;
@@ -533,13 +532,13 @@ const selectProject = (project: any) => {
 }
 
 .slide-fade-enter-active {
-  transition: all 0.4s ease-in-out;
+  transition: all 0.3s ease-in-out;
 }
 
-.slide-fade-leave-active {
-  transition: all 0.4s ease-in;
+/* .slide-fade-leave-active {
+  transition: all 0.2s ease;
 }
-
+ */
 .slide-fade-enter-from,
 .slide-fade-leave-to {
   transform: translateY(20px);
