@@ -1,9 +1,11 @@
 <template>
-  <div class="home">
-    <Header />
-    <Project class="home__main" />
-    <Copyright />
-  </div>
+  <NuxtLayout name="default">
+    <div class="home">
+      <Header />
+      <Project class="home__main" />
+      <Copyright />
+    </div>
+  </NuxtLayout>
 </template>
 
 <script lang="ts" setup></script>

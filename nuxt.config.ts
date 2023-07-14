@@ -50,4 +50,7 @@ export default defineNuxtConfig({
   device: {
     refreshOnResize: true,
   },
+  robots: {
+    UserAgent: '*',
+  },
 })
