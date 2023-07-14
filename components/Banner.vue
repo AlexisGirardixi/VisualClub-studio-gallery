@@ -1,17 +1,27 @@
 <template>
   <div class="banner">
-    <p v-for="n in 3" :key="n" class="banner__text">
+    <p :key="props.text" class="banner__text" :class="animationClass">
       <span class="banner__item"> {{ props.text }}</span>
     </p>
   </div>
 </template>
 
 <script lang="ts" setup>
-const { t } = useI18n()
-
 const props = defineProps<{
   text: string
 }>()
+
+const animationClass = ref('')
+
+watch(
+  () => props.text,
+  () => {
+    animationClass.value = 'reset-animation'
+    setTimeout(() => {
+      animationClass.value = ''
+    }, 10)
+  }
+)
 </script>
 
 <style scoped lang="scss">
@@ -37,6 +47,10 @@ const props = defineProps<{
   animation: animate 40s linear infinite 5s;
   animation-delay: 5s;
   margin-left: $gutter * 1.5;
+}
+
+.reset-animation {
+  animation-name: none;
 }
 
 @keyframes animate {
