@@ -85,7 +85,7 @@
               v-if="option.name !== projectData.selectProject.name"
               class="project__dropdownItem"
             >
-              <span>{{ option.name }}</span>
+              <span class="project__name">{{ option.name }}</span>
               <span class="project__tag"> {{ option.tag }}</span>
             </div>
           </li>
@@ -93,14 +93,13 @@
       </Transition>
       <Banner :text="t(projectData.selectProject.text)" />
     </div>
-    <ul class="project__pictureFlexWeb">
+    <ul class="project__pictureGallery">
       <li
         v-for="(item, index) in projectData.selectProject.picture"
         :key="index"
         class="project__listPictureProject"
         :style="{ order: isDesktop ? item.order : 'unset' }"
       >
-        <span class="index">{{ index }}</span>
         <img :src="item.url" :alt="item.name" class="project__picture" />
       </li>
     </ul>
@@ -612,23 +611,25 @@ const selectProject = (project: any) => {
 </script>
 
 <style scoped lang="scss">
-.index {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  color: red;
-}
 .project {
   border-bottom: 1px solid #b9b9b9;
 }
 
 .project__blockFixed {
   position: fixed;
-  top: 39px;
+  top: 40px;
   right: 0;
   left: 0;
   background-color: $colorLight;
   z-index: 1;
+}
+
+.project__buttonDropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 41px;
 }
 
 .project__blockName {
@@ -646,14 +647,6 @@ const selectProject = (project: any) => {
   }
 }
 
-.project__buttonDropdown {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100vw;
-  height: 41px;
-}
-
 .project__dropdownMenu {
   margin-left: $gutter * 4.5;
   margin-right: $gutter * 2;
@@ -663,14 +656,19 @@ const selectProject = (project: any) => {
   margin-bottom: $gutter;
   display: flex;
   justify-content: space-between;
+  cursor: pointer;
 }
 
 .project__tag {
   color: #b9b9b9;
 
   &--gutter {
-    margin-right: $gutter * 3;
+    margin-right: $gutter * 2;
   }
+}
+
+.project__pictureGallery {
+  margin-top: $gutter * 12.3;
 }
 
 .project__listPictureProject {
@@ -684,17 +682,19 @@ const selectProject = (project: any) => {
 }
 
 @media screen and (min-width: 1024px) {
-  .test {
-    order: 0;
-  }
-  .project__pictureFlexWeb {
+  .project__pictureGallery {
     display: flex;
     flex-wrap: wrap;
   }
 
+  .project__name {
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
   .project__listPictureProject {
     width: 50%;
-    order: 1;
   }
 }
 
@@ -702,14 +702,9 @@ const selectProject = (project: any) => {
   transition: all 0.3s ease-in-out;
 }
 
-/* .slide-fade-leave-active {
-  transition: all 0.2s ease;
-}
- */
 .slide-fade-enter-from,
 .slide-fade-leave-to {
   transform: translateY(20px);
   opacity: 0;
 }
 </style>
-composable/useDeviceSize
