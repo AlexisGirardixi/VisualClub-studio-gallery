@@ -4,13 +4,19 @@
       <NuxtLink
         to="/"
         class="choiceLanguage__item"
-        :class="{ 'choiceLanguage__item--active': route.path === '/' }"
+        :class="{
+          'choiceLanguage__item--active':
+            route.path === '/' || route.path === '/fr',
+        }"
         >Work</NuxtLink
       >
       <NuxtLink
         to="/info"
         class="choiceLanguage__item"
-        :class="{ 'choiceLanguage__item--active': route.path === '/info' }"
+        :class="{
+          'choiceLanguage__item--active':
+            route.path === '/info' || route.path === '/fr/info',
+        }"
         >Info</NuxtLink
       >
     </div>
