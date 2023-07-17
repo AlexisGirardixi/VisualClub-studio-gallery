@@ -23,7 +23,7 @@
         </li>
         <li class="info__list">
           <Copyright class="info__copyright" />
-          <span class="info__tag">#@</span>
+          <span class="info__tag">#&copy;</span>
         </li>
       </ul>
     </div>

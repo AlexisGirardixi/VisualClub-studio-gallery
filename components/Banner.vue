@@ -1,6 +1,6 @@
 <template>
   <div class="banner">
-    <p :key="props.text" class="banner__text" :class="animationClass">
+    <p v-for="n in 3" :key="n" class="banner__text" :class="animationClass">
       <span class="banner__item"> {{ props.text }}</span>
     </p>
   </div>
