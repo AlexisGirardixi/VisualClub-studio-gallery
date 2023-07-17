@@ -29,6 +29,8 @@ export default defineNuxtConfig({
 
       {
         defaultLocale: 'en',
+        detectBrowserLanguage: false,
+        lagacy: false,
         locales: [
           {
             code: 'en',

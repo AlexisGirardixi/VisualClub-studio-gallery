@@ -2,7 +2,7 @@
   <div class="choiceLanguage">
     <div>
       <NuxtLink
-        to="/"
+        :to="localePath('/')"
         class="choiceLanguage__item"
         :class="{
           'choiceLanguage__item--active':
@@ -11,7 +11,7 @@
         >Work</NuxtLink
       >
       <NuxtLink
-        to="/info"
+        :to="localePath('/info')"
         class="choiceLanguage__item"
         :class="{
           'choiceLanguage__item--active':
@@ -39,6 +39,7 @@
 <script setup>
 const { locales, locale } = useI18n()
 const switchLocalePath = useSwitchLocalePath()
+const localePath = useLocalePath()
 const route = useRoute()
 </script>
 
