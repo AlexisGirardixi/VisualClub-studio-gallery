@@ -46,6 +46,7 @@ export default defineNuxtConfig({
       },
     ],
     '@nuxtjs/device',
+    ['@pinia/nuxt', { autoImports: ['defineStore'] }],
   ],
   device: {
     refreshOnResize: true,

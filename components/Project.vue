@@ -68,10 +68,10 @@
             height="20"
             class="project__icon"
             :class="{ 'project__icon--open': projectData.isOpen }"
-          /><span>{{ projectData.selectProject.name }}</span>
+          /><span>{{ mainStore.selectProject.name }}</span>
         </div>
         <span class="project__tag project__tag--gutter">
-          {{ projectData.selectProject.tag }}</span
+          {{ mainStore.selectProject.tag }}</span
         >
       </button>
       <Transition name="slide-fade">
@@ -82,7 +82,7 @@
             @click="selectProject(option)"
           >
             <div
-              v-if="option.name !== projectData.selectProject.name"
+              v-if="option.name !== mainStore.selectProject.name"
               class="project__dropdownItem"
             >
               <span class="project__name">{{ option.name }}</span>
@@ -91,11 +91,11 @@
           </li>
         </ul>
       </Transition>
-      <Banner :text="t(projectData.selectProject.text)" />
+      <Banner :text="t(mainStore.selectProject.text)" />
     </div>
     <ul class="project__pictureGallery">
       <li
-        v-for="(item, index) in projectData.selectProject.picture"
+        v-for="(item, index) in mainStore.selectProject.picture"
         :key="index"
         class="project__listPictureProject"
         :style="{ order: isDesktop ? item.order : 'unset' }"
@@ -107,12 +107,15 @@
 </template>
 
 <script setup lang="ts">
+import { useMainStore } from '@/store/main'
 const { isDesktop } = useDevice()
 const { t } = useI18n()
 
+const mainStore = useMainStore()
+
 const projectData = reactive({
   isOpen: false,
-  selectProject: {
+  /*   selectProject: {
     name: 'Hills',
     tag: '#webdesign #traniningwork',
     text: 'project.hills',
@@ -158,7 +161,7 @@ const projectData = reactive({
         order: 6,
       },
     ],
-  },
+  }, */
   options: [
     {
       name: 'Hills',
@@ -602,10 +605,10 @@ const toogleDropdown = () => {
 }
 
 const selectProject = (project: any) => {
-  if (project.name !== projectData.selectProject.name) {
-    projectData.selectProject = project
+  if (project.name !== mainStore.selectProject.name) {
+    mainStore.selectProject = project
   }
-  projectData.selectProject = project
+  mainStore.selectProject = project
   projectData.isOpen = false
 }
 </script>
