@@ -2,7 +2,7 @@
   {
     "en": {
       "project": {
-        "hills": "Hills is a travel agency specializing in mountain getaways. Whether you are an avid hiker, an extreme sports enthusiast or simply looking for a peaceful stay in the heart of nature, Hills offers you unique and memorable experiences in the most beautiful mountain regions of the world.",
+        "hills": "Hills is a travel agency specializing in mountain getaways. Whether you are an avid hiker, an extreme sports enthusiast or simply looking for a peaceful stay in the heart of nature, Hills offers you unique and memorable experiences in the most beautiful mountain regions of the world. Images ©Neom",
 
         "visualClub": "Visual Club is a creative agency that works to surpass the competition and the objectives of companies and brands, by offering the best creative solutions.",
 
@@ -16,9 +16,9 @@
 
         "dalziel": "The collections of Dalziel, The Second Wave are distinguished by their bold and committed aesthetic. Inspired by the Black Panters movement, the clothing is designed to challenge gender norms and promote inclusivity. The brand emphasizes autonomy and self-expression, encouraging everyone to embrace their own identity. Bright colors and striking patterns reflect the militant energy and determination that marked this era.",
 
-        "imm": "IMM is a true gateway to simplified housing access. Their main objective is to facilitate and make the process of acquiring housing for everyone easier and more accessible. Aware of the challenges and complexities that individuals face when looking for a home, I have designed an innovative approach to simplify every step of the real estate journey.",
+        "imm": "IMM is a true gateway to simplified housing access. Their main objective is to facilitate and make the process of acquiring housing for everyone easier and more accessible. Aware of the challenges and complexities that individuals face when looking for a home, I have designed an innovative approach to simplify every step of the real estate journey. Images ©Samsung UK",
 
-        "diversion": "Diversion is a magazine centered on art as a whole, it questions the link between the different forms of art through a unique issue in each publication. This first issue questions diversion with a special file on Barbara Kruger, an emblematic figure of art, she diverts advertising visuals towards committed works with strong messages. We will also look at sculpture, painting, street art, cinema and many other areas to try to deepen this subject. This is a fictional magazine, not commercialized and making no changes to the original works.",
+        "diversion": "Diversion is a magazine centered on art as a whole, it questions the link between the different forms of art through a unique issue in each publication. This first issue questions diversion with a special file on Barbara Kruger, an emblematic figure of art, she diverts advertising visuals towards committed works with strong messages. We will also look at sculpture, painting, street art, cinema and many other areas to try to deepen this subject. This is a fictional magazine, not commercialized and making no changes to the original works. Images ©Gordon Parks",
 
         "colombaix" :"Founded by a passionate designer, Colombaix harmoniously combines French influence and rich Colombian traditions. Each product of the brand reflects the union between these two cultures, creating unique pieces imbued with authenticity and creativity.",
 
@@ -29,7 +29,7 @@
     },
     "fr": {
       "project": {
-        "hills": "Hills est une agence de voyages spécialisée dans les escapades à la montagne. Que vous soyez un randonneur passionné, un amateur de sports extrêmes ou simplement à la recherche d'un séjour paisible en pleine nature, Hills vous propose des expériences uniques et mémorables dans les plus belles régions de montagne du monde.",
+        "hills": "Hills est une agence de voyages spécialisée dans les escapades à la montagne. Que vous soyez un randonneur passionné, un amateur de sports extrêmes ou simplement à la recherche d'un séjour paisible en pleine nature, Hills vous propose des expériences uniques et mémorables dans les plus belles régions de montagne du monde. Images ©Neom",
 
         "visualClub": "Visual Club est une agence créative qui travaille à surpasser la concurrence et les objectifs des entreprises et des marques, en offrant les meilleures solutions créatives.",
 
@@ -43,10 +43,10 @@
 
         "dalziel": "Les collections de Dalziel, The Second Wave se distinguent par leur esthétique audacieuse et engagée. Inspirés du mouvement Black Panters, les vêtements sont conçus pour défier les normes de genre et promouvoir l'inclusivité. La marque met l'accent sur l'autonomie et l'expression de soi, encourageant chacun à adopter sa propre identité. Des couleurs vives et des motifs saisissants reflètent l'énergie militante et la détermination qui ont marqué cette époque.",
 
-        "imm": "IMM est une véritable passerelle vers un accès simplifié au logement. Leur objectif principal est de faciliter et de rendre plus accessible le processus d'acquisition d'un logement pour tous. Conscients des défis et des complexités auxquels sont confrontés les individus lorsqu'ils cherchent un logement, j’ai conçu une approche novatrice pour simplifier chaque étape du parcours immobilier.",
+        "imm": "IMM est une véritable passerelle vers un accès simplifié au logement. Leur objectif principal est de faciliter et de rendre plus accessible le processus d'acquisition d'un logement pour tous. Conscients des défis et des complexités auxquels sont confrontés les individus lorsqu'ils cherchent un logement, j’ai conçu une approche novatrice pour simplifier chaque étape du parcours immobilier. Images ©Samsung UK",
 
         "diversion": "Diversion est un magazine centré sur l'art dans sa globalité, il interroge le lien entre les différentes formes d'art à travers un numéro unique dans chaque publication.
-        Ce premier numéro interroge le détournement avec un dossier spécial sur Barbara Kruger, figure emblématique de l'art, elle détourne les visuels publicitaires vers des œuvres engagées aux messages forts. Nous nous pencherons également sur la sculpture, la peinture, le street art, le cinéma et bien d'autres domaines pour tenter d'approfondir ce sujet. Il s'agit d'un magazine fictif, non commercialisé et n'apportant aucune modification aux œuvres originales.",
+        Ce premier numéro interroge le détournement avec un dossier spécial sur Barbara Kruger, figure emblématique de l'art, elle détourne les visuels publicitaires vers des œuvres engagées aux messages forts. Nous nous pencherons également sur la sculpture, la peinture, le street art, le cinéma et bien d'autres domaines pour tenter d'approfondir ce sujet. Il s'agit d'un magazine fictif, non commercialisé et n'apportant aucune modification aux œuvres originales. Images ©Gordon Parks",
 
         "colombaix": "Fondée par une créatrice passionnée, Colombaix marie harmonieusement l'influence française et les riches traditions colombiennes. Chaque produit de la marque reflète l'union entre ces deux cultures, créant ainsi des pièces uniques empreintes d'authenticité et de créativité.",
 
@@ -82,10 +82,20 @@
             @click="selectProject(option)"
           >
             <div
-              v-if="option.name !== mainStore.selectProject.name"
               class="project__dropdownItem"
+              :class="{
+                'project__dropdownItem--disabled': option.name === 'Bond',
+              }"
             >
-              <span class="project__name">{{ option.name }}</span>
+              <span
+                class="project__name"
+                :class="{
+                  'project__name--active':
+                    option.name === mainStore.selectProject.name,
+                  'project__name--disabled': option.name === 'Bond',
+                }"
+                >{{ option.name }}</span
+              >
               <span class="project__tag"> {{ option.tag }}</span>
             </div>
           </li>
@@ -115,53 +125,6 @@ const mainStore = useMainStore()
 
 const projectData = reactive({
   isOpen: false,
-  /*   selectProject: {
-    name: 'Hills',
-    tag: '#webdesign #traniningwork',
-    text: 'project.hills',
-    picture: [
-      {
-        url: '/picture/project/hills/hills-1.webp',
-        name: '#webdesign #traniningwork #Hills',
-        order: 0,
-      },
-      {
-        url: '/picture/project/hills/hills-2.webp',
-        name: '#webdesign #traniningwork #Hills',
-        order: 1,
-      },
-      {
-        url: '/picture/project/hills/hills-3.webp',
-        name: '#webdesign #traniningwork #Hills',
-        order: 3,
-      },
-      {
-        url: '/picture/project/hills/hills-4.webp',
-        name: '#webdesign #traniningwork #Hills',
-        order: 2,
-      },
-      {
-        url: '/picture/project/hills/hills-5.webp',
-        name: '#webdesign #traniningwork #Hills',
-        order: 4,
-      },
-      {
-        url: '/picture/project/hills/hills-6.webp',
-        name: '#webdesign #traniningwork #Hills',
-        order: 5,
-      },
-      {
-        url: '/picture/project/hills/hills-7.webp',
-        name: '#webdesign #traniningwork #Hills',
-        order: 7,
-      },
-      {
-        url: '/picture/project/hills/hills-8.webp',
-        name: '#webdesign #traniningwork #Hills',
-        order: 6,
-      },
-    ],
-  }, */
   options: [
     {
       name: 'Hills',
@@ -596,7 +559,12 @@ const projectData = reactive({
         },
       ],
     },
-    { name: 'Bond', tag: '#appdesign', picture: [{ url: '', name: '' }] },
+    {
+      name: 'Bond',
+      tag: '#appdesign',
+      text: '',
+      picture: [{ url: '', name: '' }],
+    },
   ],
 })
 
@@ -605,11 +573,13 @@ const toogleDropdown = () => {
 }
 
 const selectProject = (project: any) => {
-  if (project.name !== mainStore.selectProject.name) {
+  if (project.name !== 'Bond') {
+    if (project.name !== mainStore.selectProject.name) {
+      mainStore.selectProject = project
+    }
     mainStore.selectProject = project
+    projectData.isOpen = false
   }
-  mainStore.selectProject = project
-  projectData.isOpen = false
 }
 </script>
 
@@ -660,6 +630,20 @@ const selectProject = (project: any) => {
   display: flex;
   justify-content: space-between;
   cursor: pointer;
+
+  &--disabled {
+    cursor: not-allowed !important;
+  }
+}
+
+.project__name {
+  &--active {
+    text-decoration: underline;
+  }
+
+  &--disabled {
+    color: #b9b9b9;
+  }
 }
 
 .project__tag {
