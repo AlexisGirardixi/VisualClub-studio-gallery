@@ -18,7 +18,7 @@
           <span class="info__tag">#instagram</span>
         </li>
         <li class="info__list">
-          <span>Download my resume</span>
+          <DownloadFiles />
           <span>></span>
         </li>
         <li class="info__list">
