@@ -1,28 +1,37 @@
 {
   "private": true,
+  "type": "module",
+  "packageManager": "yarn@1.22.22",
+  "engines": {
+    "node": ">=24.15.0"
+  },
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
   },
   "devDependencies": {
-    "@nuxtjs/device": "^3.1.0",
-    "@nuxtjs/eslint-config-typescript": "^12.0.0",
-    "@nuxtjs/i18n": "^8.0.0-beta.12",
-    "eslint": "^8.44.0",
-    "eslint-config-prettier": "^8.8.0",
-    "eslint-plugin-nuxt": "^4.0.0",
-    "eslint-plugin-prettier": "^4.2.1",
-    "nuxt": "3.6.1",
-    "prettier": "^2.8.8",
-    "sass": "^1.63.6",
-    "sass-loader": "^13.3.2",
-    "typescript": "^5.1.6"
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxtjs/device": "^4.0.0",
+    "@nuxtjs/i18n": "^10.8.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-prettier": "^5.5.7",
+    "nuxt": "^4.7.1",
+    "prettier": "^3.10.2",
+    "rolldown": "^1.4.0",
+    "sass": "^1.108.2",
+    "typescript": "~6.0.3",
+    "vue-tsc": "^3.4.1"
   },
   "dependencies": {
-    "@nuxtjs/robots": "^3.0.0",
-    "@pinia/nuxt": "^0.4.11"
+    "@nuxtjs/robots": "^7.1.0",
+    "@pinia/nuxt": "^1.0.3",
+    "@vue/devtools-api": "^8.2.1",
+    "pinia": "^4.1.0"
   }
 }

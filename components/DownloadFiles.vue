@@ -15,6 +15,7 @@
 <template>
   <nuxt-link
     to="/downloadFiles/Resume.pdf"
+    external
     :download="t('resume')"
     target="_blank"
     rel="noopener noreferrer"

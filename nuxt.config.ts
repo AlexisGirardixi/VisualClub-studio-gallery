@@ -1,6 +1,7 @@
-// https://v3.nuxtjs.org/api/configuration/nuxt.config
+// https://nuxt.com/docs/api/configuration/nuxt-config
 
 export default defineNuxtConfig({
+  compatibilityDate: '2026-12-07',
   runtimeConfig: {
     public: {
       instagram: 'https://www.instagram.com/visualclub_studio',
@@ -10,47 +11,43 @@ export default defineNuxtConfig({
       gallery: 'http://www.bananamisu.fr/',
     },
   },
-  css: ['@/assets/styles/main.scss'],
+  css: ['~/assets/styles/main.scss'],
 
   vite: {
     css: {
       preprocessorOptions: {
         scss: {
-          additionalData: '@use "@/assets/styles/_vars.scss" as *; ',
+          additionalData: '@use "~/assets/styles/_vars.scss" as *;\n',
         },
       },
     },
   },
   modules: [
-    ['@nuxtjs/robots', { UserAgent: '*' }],
+    '@nuxt/eslint',
+    '@nuxtjs/robots',
     '@nuxtjs/device',
-    [
-      '@nuxtjs/i18n',
-
+    '@nuxtjs/i18n',
+    '@pinia/nuxt',
+  ],
+  i18n: {
+    defaultLocale: 'en',
+    detectBrowserLanguage: false,
+    locales: [
       {
-        defaultLocale: 'en',
-        detectBrowserLanguage: false,
-        lagacy: false,
-        locales: [
-          {
-            code: 'en',
-            name: 'En',
-            nameMobile: 'Not in French ',
-            iso: 'en-US',
-          },
-          {
-            code: 'fr',
-            name: 'Fr',
-            nameMobile: 'Français',
-            iso: 'fr-FR',
-          },
-        ],
+        code: 'en',
+        name: 'En',
+        nameMobile: 'Not in French ',
+        language: 'en-US',
+      },
+      {
+        code: 'fr',
+        name: 'Fr',
+        nameMobile: 'Français',
+        language: 'fr-FR',
       },
     ],
-    '@nuxtjs/device',
-    ['@pinia/nuxt', { autoImports: ['defineStore'] }],
-  ],
-  device: {
-    refreshOnResize: true,
+  },
+  pinia: {
+    storesDirs: ['./store/**'],
   },
 })

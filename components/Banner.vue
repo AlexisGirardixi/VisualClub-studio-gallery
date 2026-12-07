@@ -20,7 +20,7 @@ watch(
     setTimeout(() => {
       animationClass.value = ''
     }, 10)
-  }
+  },
 )
 </script>
 

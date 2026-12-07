@@ -1,5 +1,18 @@
+export interface ProjectPicture {
+  url: string
+  name: string
+  order?: number
+}
+
+export interface Project {
+  name: string
+  tag: string
+  text: string
+  picture: ProjectPicture[]
+}
+
 export const useMainStore = defineStore('mainStore', {
-  state: () => ({
+  state: (): { selectProject: Project } => ({
     selectProject: {
       name: 'Hills',
       tag: '#webdesign #traniningwork',

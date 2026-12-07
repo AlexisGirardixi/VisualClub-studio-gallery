@@ -117,7 +117,7 @@
 </template>
 
 <script setup lang="ts">
-import { useMainStore } from '@/store/main'
+import { type Project, useMainStore } from '~/store/main'
 const { isDesktop } = useDevice()
 const { t } = useI18n()
 
@@ -572,7 +572,7 @@ const toogleDropdown = () => {
   projectData.isOpen = !projectData.isOpen
 }
 
-const selectProject = (project: any) => {
+const selectProject = (project: Project) => {
   if (project.name !== 'Bond') {
     if (project.name !== mainStore.selectProject.name) {
       mainStore.selectProject = project
