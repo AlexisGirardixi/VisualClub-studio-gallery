@@ -4,6 +4,7 @@ const head = useLocaleHead({
   key: 'id',
   seo: true,
 })
+const asset = usePublicAsset()
 </script>
 
 <template>
@@ -18,9 +19,12 @@ const head = useLocaleHead({
             :href="link.href"
             :hreflang="link.hreflang"
           />
-
-          <Link rel="icon" type="image/png" href="/picture/favicon.png" />
         </template>
+        <Link
+          rel="icon"
+          type="image/png"
+          :href="asset('/picture/favicon.png')"
+        />
         <Meta
           name="description"
           content="VisualClub-studio est une agence créative œuvrant à l'international depuis Lille Paris et Montréal. Entouré d’une communauté créative multidisciplinaire, nous pensons, créons et vous remettons tous les livrables en mains propres dans un temps record"

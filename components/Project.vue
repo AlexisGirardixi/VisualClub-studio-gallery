@@ -62,7 +62,7 @@
       <button class="project__buttonDropdown" @click="toogleDropdown">
         <div class="project__blockName">
           <img
-            src="/picture/svg/IconDropdown.svg"
+            :src="asset('/picture/svg/IconDropdown.svg')"
             alt=""
             width="20"
             height="20"
@@ -110,7 +110,7 @@
         class="project__listPictureProject"
         :style="{ order: isDesktop ? item.order : 'unset' }"
       >
-        <img :src="item.url" :alt="item.name" class="project__picture" />
+        <img :src="asset(item.url)" :alt="item.name" class="project__picture" />
       </li>
     </ul>
   </div>
@@ -122,6 +122,7 @@ const { isDesktop } = useDevice()
 const { t } = useI18n()
 
 const mainStore = useMainStore()
+const asset = usePublicAsset()
 
 const projectData = reactive({
   isOpen: false,

@@ -14,7 +14,7 @@
 
 <template>
   <nuxt-link
-    to="/downloadFiles/Resume.pdf"
+    :to="asset('/downloadFiles/Resume.pdf')"
     external
     :download="t('resume')"
     target="_blank"
@@ -27,6 +27,7 @@
 
 <script setup lang="ts">
 const { t } = useI18n()
+const asset = usePublicAsset()
 </script>
 
 <style scoped lang="scss">

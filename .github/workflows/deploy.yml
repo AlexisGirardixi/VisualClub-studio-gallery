@@ -22,13 +22,13 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-          cache: yarn
+          node-version-file: .nvmrc
+          cache: npm
 
-      - run: yarn install --frozen-lockfile
+      - run: npm ci
 
       - name: Generate static site
-        run: yarn generate
+        run: npm run generate
         env:
           NUXT_APP_BASE_URL: /${{ github.event.repository.name }}/
 
